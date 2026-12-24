@@ -16,6 +16,30 @@ IA com Rota Reserva é um guia com uma demonstração para quem quer experimenta
 
 > Quero experimentar uma rota reserva para um configurador fictício de fones. O resultado precisa mudar a cor e girar a vista. Use como contexto https://inematds.github.io/ia-com-rota-reserva/guia/ . Sugira uma ferramenta e um teste que eu consiga conferir. Diga onde os dados seriam processados e quanto poderia custar. Aguarde meu aval antes de usar serviços externos ou alterar configurações.
 
+## Quanto custa
+
+O guia, o kit e a simulação são grátis, e a simulação não pede conta. Para usar a rota reserva de verdade, você precisa de contas em serviços de IA. Alguns têm limites de uso e outros podem cobrar: confira o preço no site oficial de cada um.
+
+- **🧠 IA:** Seu chat de IA lê o pedido pronto e monta um plano de teste. Isso gasta o limite do plano que você já usa.
+- **⚙️ Programa, sem IA:** A simulação da troca de rota roda no navegador, com respostas fictícias. Não chama IA e não gasta nada.
+- **🔌 Serviço externo:** Opcional: provedores ligados ao FreeLLMAPI, Arena e v0. Cada um tem seus limites e preços, e alguns podem cobrar.
+
+## O que vem no kit
+
+Este kit serve para você entender, numa simulação, como uma segunda IA assume o pedido quando a primeira bate no limite, e planejar seu próprio teste. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Simulador de rota reserva](guia/index.html)**: mostra, com respostas fictícias, o que acontece quando a IA principal falha e se a reserva responde.
+- **[Configurador de fones](guia/index.html)**: abre quando uma rota simulada responde e deixa você trocar a cor e girar os fones na tela.
+- **[Pedido pronto para o seu chat](guia/index.html)**: pede à sua IA uma ferramenta, um teste, o custo e onde os dados passam, e manda esperar seu aval.
+
+**O que vem junto**
+
+- **[Passo a passo com serviços reais](README.md)**: orienta a ligar o Claude ao FreeLLMAPI, o programa que troca de IA, com dois provedores e suas chaves.
+- **[Bloco para o terminal](README.md)**: abre o Claude Code ligado ao FreeLLMAPI no macOS ou Linux e pede a chave sem mostrá-la na tela.
+- **[Tabela de conferência](README.md)**: lista o que verificar em cada ferramenta antes de usar, como acesso, limites e necessidade de saldo.
+
 ## Instalação técnica
 
 Para testar sem instalar nada, [baixe o ZIP do projeto](https://github.com/inematds/ia-com-rota-reserva/archive/refs/heads/main.zip), extraia a pasta e dê dois cliques em `guia/index.html`.

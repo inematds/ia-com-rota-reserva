@@ -16,6 +16,30 @@ IA com Rota Reserva is a guide with a demonstration for people who want to try A
 
 > I want to try a backup route for a fictional headphone configurator. The result needs to change the color and rotate the view. Use https://inematds.github.io/ia-com-rota-reserva/guia/en/ as context. Suggest a tool and a test I can verify. Say where the data would be processed and how much it might cost. Wait for my approval before using external services or changing settings.
 
+## How much it costs
+
+The guide, the kit, and the simulation are free, and the simulation doesn't ask for an account. To use the backup route for real, you need accounts with AI services. Some have usage limits and others may charge: check the price on each one's official site.
+
+- **🧠 AI:** Your AI chat reads the ready-made request and puts together a test plan. This uses up the limit of the plan you already have.
+- **⚙️ Software, no AI:** The route switch simulation runs in your browser, with fictional responses. It doesn't call any AI and doesn't cost anything.
+- **🔌 External service:** Optional: providers connected to FreeLLMAPI, Arena, and v0. Each one has its own limits and prices, and some may charge.
+
+## What’s in the kit
+
+This kit helps you understand, in a simulation, how a second AI takes over the request when the first one hits its limit, and plan your own test. Here’s what you get:
+
+**The main pieces**
+
+- **[Backup route simulator](guia/en/index.html)**: shows, with fictional responses, what happens when the main AI fails and whether the backup responds.
+- **[Headphone configurator](guia/en/index.html)**: opens when a simulated route responds and lets you change the color and rotate the headphones on the screen.
+- **[Ready-made request for your chat](guia/en/index.html)**: asks your AI for a tool, a test, the cost, and where the data goes, and tells it to wait for your approval.
+
+**What comes with it**
+
+- **[Step-by-step guide with real services](README.en.md)**: walks you through connecting Claude to FreeLLMAPI, the program that switches AIs, with two providers and their keys.
+- **[Block for the terminal](README.en.md)**: opens Claude Code connected to FreeLLMAPI on macOS or Linux and asks for the key without showing it on the screen.
+- **[Checklist table](README.en.md)**: lists what to verify in each tool before using it, such as access, limits, and whether you need a balance.
+
 ## Technical setup
 
 To try it without installing anything, [download the project ZIP](https://github.com/inematds/ia-com-rota-reserva/archive/refs/heads/main.zip), extract the folder, and double-click `guia/index.html`.

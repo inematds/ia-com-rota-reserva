@@ -16,6 +16,30 @@ IA con Ruta de Respaldo es una guía con una demostración para quienes quieren 
 
 > Quiero probar una ruta de respaldo para un configurador ficticio de auriculares. El resultado debe cambiar el color y girar la vista. Usa como contexto https://inematds.github.io/ia-com-rota-reserva/guia/es/ . Sugiere una herramienta y una prueba que pueda verificar. Indica dónde se procesarían los datos y cuánto podría costar. Espera mi aprobación antes de usar servicios externos o cambiar configuraciones.
 
+## Cuánto cuesta
+
+La guía, el kit y la simulación son gratis, y la simulación no pide cuenta. Para usar la ruta de respaldo de verdad, necesitas cuentas en servicios de IA. Algunos tienen límites de uso y otros pueden cobrar: revisa el precio en el sitio oficial de cada uno.
+
+- **🧠 IA:** Tu chat de IA lee la solicitud lista y arma un plan de prueba. Esto consume el límite del plan que ya usas.
+- **⚙️ Programa, sin IA:** La simulación del cambio de ruta se ejecuta en el navegador, con respuestas ficticias. No llama a ninguna IA y no gasta nada.
+- **🔌 Servicio externo:** Opcional: proveedores conectados a FreeLLMAPI, Arena y v0. Cada uno tiene sus límites y precios, y algunos pueden cobrar.
+
+## Qué incluye el kit
+
+Este kit te ayuda a entender, en una simulación, cómo una segunda IA se hace cargo de la solicitud cuando la primera llega al límite, y a planear tu propia prueba. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Simulador de ruta de respaldo](guia/es/index.html)**: muestra, con respuestas ficticias, qué pasa cuando la IA principal falla y si la de respaldo responde.
+- **[Configurador de auriculares](guia/es/index.html)**: se abre cuando una ruta simulada responde y te deja cambiar el color y girar los auriculares en la pantalla.
+- **[Solicitud lista para tu chat](guia/es/index.html)**: le pide a tu IA una herramienta, una prueba, el costo y por dónde pasan los datos, y le indica que espere tu aprobación.
+
+**Qué viene incluido**
+
+- **[Paso a paso con servicios reales](README.es.md)**: te guía para conectar Claude con FreeLLMAPI, el programa que cambia de IA, con dos proveedores y sus claves.
+- **[Bloque para la terminal](README.es.md)**: abre Claude Code conectado a FreeLLMAPI en macOS o Linux y pide la clave sin mostrarla en la pantalla.
+- **[Tabla de verificación](README.es.md)**: enumera qué revisar en cada herramienta antes de usarla, como el acceso, los límites y la necesidad de saldo.
+
 ## Instalación técnica
 
 Para probarlo sin instalar nada, [descarga el ZIP del proyecto](https://github.com/inematds/ia-com-rota-reserva/archive/refs/heads/main.zip), extrae la carpeta y haz doble clic en `guia/index.html`.

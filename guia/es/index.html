@@ -113,7 +113,7 @@
   @media(prefers-reduced-motion:reduce){.headphones{transition:none}}
   .resumo img{margin-top:18px;width:100%;max-width:660px;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
   body.light nav{background:rgba(246,247,249,.95)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -131,7 +131,7 @@
   <div class="cta"><a class="btn" href="#prova">Probar el cambio</a><a class="btn ghost" href="#como">Conocer las herramientas</a></div></div>
   <figure><img src="../assets/hero.jpg" width="1400" height="788" alt="Rutas alternativas entre una laptop y unos auriculares"></figure>
 </div></header>
-<section id="resumo" class="resumo"><div class="wrap"><span class="chip">En resumen</span><p>IA con Ruta de Respaldo es una guía con una demostración para quienes quieren probar herramientas de IA con límites de uso. Muestra cómo FreeLLMAPI intenta usar otro proveedor, el servicio que recibe tu solicitud y proporciona el modelo, y dónde entran Claude Desktop, Claude Code, Arena y v0. Puedes empezar por la demostración, que se ejecuta en el navegador y usa respuestas ficticias.</p><img src="../assets/banner-grade.jpg" alt="Herramientas, rutas alternativas y ejemplos de prototipado con IA" loading="lazy" width="1200" height="675"></div></section>
+<section id="resumo" class="resumo"><div class="wrap"><span class="kicker chip">Para qué sirve este kit</span><p>IA con Ruta de Respaldo es una guía con una demostración para quienes quieren probar herramientas de IA con límites de uso. Muestra cómo FreeLLMAPI intenta usar otro proveedor, el servicio que recibe tu solicitud y proporciona el modelo, y dónde entran Claude Desktop, Claude Code, Arena y v0. Puedes empezar por la demostración, que se ejecuta en el navegador y usa respuestas ficticias.</p><img src="../assets/banner-grade.jpg" alt="Herramientas, rutas alternativas y ejemplos de prototipado con IA" loading="lazy" width="1200" height="675"></div></section>
 <section id="explicado"><div class="wrap"><h2>¿Qué cambia cuando la IA se satura?</h2><p class="sub">Decide de antemano qué merece un segundo intento y cómo comprobar el resultado.</p>
 <div class="grid g2"><article class="card"><h3>Una sola ruta</h3><p>El servicio alcanza su límite y tienes que esperar o repetir manualmente la solicitud en otra herramienta.</p></article><article class="card"><h3>Una ruta alternativa</h3><p>El enrutador prueba otra opción que configuraste. Comprueba quién respondió y prueba el resultado antes de usarlo.</p></article></div>
 </div></section>
@@ -158,6 +158,50 @@
 <article class="card"><h3>v0</h3><p>Genera y muestra prototipos de interfaces en el navegador. Consulta el plan actual y las opciones que aparecen en tu cuenta.</p></article></div>
 <p class="sub">En la referencia, FreeLLMAPI reúne Google AI Studio, Kilo Gateway, OpenRouter, NVIDIA, Z.ai y Cloudflare Workers AI. Cada proveedor tiene sus propias reglas de acceso y puede recibir el contenido que envíes.</p>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit y la simulación son gratis, y la simulación no pide cuenta. Para usar la ruta de respaldo de verdad, necesitas cuentas en servicios de IA. Algunos tienen límites de uso y otros pueden cobrar: revisa el precio en el sitio oficial de cada uno.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Tu chat de IA lee la solicitud lista y arma un plan de prueba. Esto consume el límite del plan que ya usas.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>La simulación del cambio de ruta se ejecuta en el navegador, con respuestas ficticias. No llama a ninguna IA y no gasta nada.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Opcional: proveedores conectados a FreeLLMAPI, Arena y v0. Cada uno tiene sus límites y precios, y algunos pueden cobrar.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Probar el cambio de ruta en la página</td><td data-l="Quién lo hace">⚙️ Programa en el navegador</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Pegar la solicitud lista en tu chat de IA</td><td data-l="Quién lo hace">🧠 IA de tu chat</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Registrar dos proveedores y el orden de respaldo en FreeLLMAPI</td><td data-l="Quién lo hace">🙋 Tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo"><code>free-claude-code</code>, en Models → Fallback chains</td></tr>
+<tr><td data-l="Etapa">Hacer una pregunta corta en el Playground de FreeLLMAPI</td><td data-l="Quién lo hace">🔌 API del proveedor elegido</td><td data-l="Qué gasta">puede cobrar por uso</td><td data-l="Dónde se cambia el modelo"><code>free-claude-code</code>, en Models → Fallback chains</td></tr>
+<tr><td data-l="Etapa">Usar Claude Code en la terminal por la ruta de respaldo</td><td data-l="Quién lo hace">🔌 API del proveedor que responda</td><td data-l="Qué gasta">puede cobrar por uso</td><td data-l="Dónde se cambia el modelo"><code>ANTHROPIC_MODEL</code></td></tr>
+</table></div>
+<p class="cu-n">La variable <code>ANTHROPIC_MODEL</code> está en el bloque de comandos del README. Antes de crear la clave de Google AI Studio, revisa si tu proyecto de Google tiene la facturación habilitada.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a entender, en una simulación, cómo una segunda IA se hace cargo de la solicitud cuando la primera llega al límite, y a planear tu propia prueba. Para eso, recibes todo lo que está en la lista de abajo. La simulación se ejecuta en el navegador, sin cuenta; para usar servicios reales, necesitas instalar programas, tener claves de acceso y revisar los costos.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Simulador de ruta de respaldo</strong><span>muestra, con respuestas ficticias, qué pasa cuando la IA principal falla y si la de respaldo responde.</span></div></li>
+<li><div><strong>Configurador de auriculares</strong><span>se abre cuando una ruta simulada responde y te deja cambiar el color y girar los auriculares en la pantalla.</span></div></li>
+<li><div><strong>Solicitud lista para tu chat</strong><span>le pide a tu IA una herramienta, una prueba, el costo y por dónde pasan los datos, y le indica que espere tu aprobación.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Paso a paso con servicios reales</strong><span>te guía para conectar Claude con FreeLLMAPI, el programa que cambia de IA, con dos proveedores y sus claves.</span></div></li>
+<li><div><strong>Bloque para la terminal</strong><span>abre Claude Code conectado a FreeLLMAPI en macOS o Linux y pide la clave sin mostrarla en la pantalla.</span></div></li>
+<li><div><strong>Tabla de verificación</strong><span>enumera qué revisar en cada herramienta antes de usarla, como el acceso, los límites y la necesidad de saldo.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><h2>Cómo empezar</h2><p class="sub">Después de la simulación, usa el asistente que ya conoces en el navegador y pega la solicitud de abajo.</p>
 <div class="grid g3"><article class="card"><h3>Usa tu chat habitual</h3><p>Abre el asistente de IA que ya usas en el navegador.</p></article><article class="card"><h3>Pega el ejemplo de auriculares</h3><p>La solicitud ya viene preparada con una prueba pequeña y datos ficticios.</p></article><article class="card"><h3>Decide con el plan a la vista</h3><p>Lee el plan, comprueba dónde se generará la respuesta y solo entonces decide si quieres continuar.</p></article></div>
 <p id="prompt">Quiero probar una ruta de respaldo para un configurador ficticio de auriculares. El resultado debe cambiar el color y girar la vista. Usa como contexto https://inematds.github.io/ia-com-rota-reserva/guia/es/ . Sugiere una herramienta y una prueba que pueda verificar. Indica dónde se procesarían los datos y cuánto podría costar. Espera mi aprobación antes de usar servicios externos o cambiar configuraciones.</p>

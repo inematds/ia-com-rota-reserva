@@ -113,7 +113,7 @@
   @media(prefers-reduced-motion:reduce){.headphones{transition:none}}
   .resumo img{margin-top:18px;width:100%;max-width:660px;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
   body.light nav{background:rgba(246,247,249,.95)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -131,7 +131,7 @@
   <div class="cta"><a class="btn" href="#prova">Testar a troca</a><a class="btn ghost" href="#como">Conhecer as ferramentas</a></div></div>
   <figure><img src="assets/hero.jpg" width="1400" height="788" alt="Caminhos alternativos entre um notebook e um fone de ouvido"></figure>
 </div></header>
-<section id="resumo" class="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>IA com Rota Reserva é um guia com uma demonstração para quem quer experimentar ferramentas de IA com limites de uso. Ele mostra como o FreeLLMAPI tenta outro provedor, o serviço que recebe seu pedido e fornece o modelo, e onde entram Claude Desktop, Claude Code, Arena e v0. Você pode começar pela demonstração, que roda no navegador e usa respostas fictícias.</p><img src="assets/banner-grade.jpg" alt="Ferramentas, rotas e exemplos de prototipagem com IA" loading="lazy" width="1200" height="675"></div></section>
+<section id="resumo" class="resumo"><div class="wrap"><span class="kicker chip">Para que serve este kit</span><p>IA com Rota Reserva é um guia com uma demonstração para quem quer experimentar ferramentas de IA com limites de uso. Ele mostra como o FreeLLMAPI tenta outro provedor, o serviço que recebe seu pedido e fornece o modelo, e onde entram Claude Desktop, Claude Code, Arena e v0. Você pode começar pela demonstração, que roda no navegador e usa respostas fictícias.</p><img src="assets/banner-grade.jpg" alt="Ferramentas, rotas e exemplos de prototipagem com IA" loading="lazy" width="1200" height="675"></div></section>
 <section id="explicado"><div class="wrap"><h2>O que muda quando a IA fica ocupada?</h2><p class="sub">Você decide de antemão o que merece uma segunda tentativa e como conferir a entrega.</p>
 <div class="grid g2"><article class="card"><h3>Um único caminho</h3><p>O serviço atinge o limite e você precisa esperar ou repetir o pedido manualmente em outra ferramenta.</p></article><article class="card"><h3>Uma rota reserva</h3><p>O roteador tenta outra opção que você configurou. Você confere quem respondeu e testa o resultado antes de usá-lo.</p></article></div>
 </div></section>
@@ -158,6 +158,50 @@
 <article class="card"><h3>v0</h3><p>Gera e mostra protótipos de interface no navegador. Confira o plano atual e as opções que aparecem na sua conta.</p></article></div>
 <p class="sub">Na referência, o FreeLLMAPI reúne Google AI Studio, Kilo Gateway, OpenRouter, NVIDIA, Z.ai e Cloudflare Workers AI. Cada provedor tem suas regras de acesso e pode receber o conteúdo enviado.</p>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o kit e a simulação são grátis, e a simulação não pede conta. Para usar a rota reserva de verdade, você precisa de contas em serviços de IA. Alguns têm limites de uso e outros podem cobrar: confira o preço no site oficial de cada um.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Seu chat de IA lê o pedido pronto e monta um plano de teste. Isso gasta o limite do plano que você já usa.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>A simulação da troca de rota roda no navegador, com respostas fictícias. Não chama IA e não gasta nada.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Opcional: provedores ligados ao FreeLLMAPI, Arena e v0. Cada um tem seus limites e preços, e alguns podem cobrar.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Testar a troca de rota na página</td><td data-l="Quem faz">⚙️ Programa no navegador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar o pedido pronto no seu chat de IA</td><td data-l="Quem faz">🧠 IA do seu chat</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Cadastrar dois provedores e a ordem de reserva no FreeLLMAPI</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo"><code>free-claude-code</code>, em Models → Fallback chains</td></tr>
+<tr><td data-l="Etapa">Fazer uma pergunta curta no Playground do FreeLLMAPI</td><td data-l="Quem faz">🔌 API do provedor escolhido</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo"><code>free-claude-code</code>, em Models → Fallback chains</td></tr>
+<tr><td data-l="Etapa">Usar o Claude Code no terminal pela rota reserva</td><td data-l="Quem faz">🔌 API do provedor que responder</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo"><code>ANTHROPIC_MODEL</code></td></tr>
+</table></div>
+<p class="cu-n">A variável <code>ANTHROPIC_MODEL</code> fica no bloco de comandos do README. Antes de criar a chave do Google AI Studio, veja se o seu projeto Google tem cobrança habilitada.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você entender, numa simulação, como uma segunda IA assume o pedido quando a primeira bate no limite, e planejar seu próprio teste. Para isso, você recebe tudo o que está na lista abaixo. A simulação roda no navegador, sem conta; para usar serviços reais, você precisa instalar programas, ter chaves de acesso e conferir os custos.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Simulador de rota reserva</strong><span>mostra, com respostas fictícias, o que acontece quando a IA principal falha e se a reserva responde.</span></div></li>
+<li><div><strong>Configurador de fones</strong><span>abre quando uma rota simulada responde e deixa você trocar a cor e girar os fones na tela.</span></div></li>
+<li><div><strong>Pedido pronto para o seu chat</strong><span>pede à sua IA uma ferramenta, um teste, o custo e onde os dados passam, e manda esperar seu aval.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Passo a passo com serviços reais</strong><span>orienta a ligar o Claude ao FreeLLMAPI, o programa que troca de IA, com dois provedores e suas chaves.</span></div></li>
+<li><div><strong>Bloco para o terminal</strong><span>abre o Claude Code ligado ao FreeLLMAPI no macOS ou Linux e pede a chave sem mostrá-la na tela.</span></div></li>
+<li><div><strong>Tabela de conferência</strong><span>lista o que verificar em cada ferramenta antes de usar, como acesso, limites e necessidade de saldo.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><h2>Como começar</h2><p class="sub">Depois da simulação, use o assistente que você já conhece no navegador e cole o pedido abaixo.</p>
 <div class="grid g3"><article class="card"><h3>Use o seu chat habitual</h3><p>Abra o assistente de IA que você já usa no navegador.</p></article><article class="card"><h3>Cole o exemplo de fone</h3><p>O pedido já vem preenchido com um teste pequeno e dados fictícios.</p></article><article class="card"><h3>Decida com o plano na mão</h3><p>Leia o plano, veja onde a resposta vai ser produzida e só então decida se quer seguir.</p></article></div>
 <p id="prompt">Quero experimentar uma rota reserva para um configurador fictício de fones. O resultado precisa mudar a cor e girar a vista. Use como contexto https://inematds.github.io/ia-com-rota-reserva/guia/ . Sugira uma ferramenta e um teste que eu consiga conferir. Diga onde os dados seriam processados e quanto poderia custar. Aguarde meu aval antes de usar serviços externos ou alterar configurações.</p>
